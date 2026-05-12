@@ -1,0 +1,85 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lora:ital,wght@0,400..700;1,400..700&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Parkinsans:wght@300..800&family=Patua+One&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+}
+html,body{
+    height:100%;
+    width:100%;
+    background-color:white(173, 168, 168, 0.874);
+    display:flex;
+justify-content:center;
+align-items:center;
+    
+}
+.container{
+    height:90%;
+    width:95%;
+    background-color:yellow;
+    border-radius:20px;
+    display:flex;
+    overflow:hidden
+
+    
+    
+}
+.first{
+height:100%;
+width:60%;
+background-color:gold;
+}
+.second{
+height:100%;
+width:40%;
+background-color:rgb(247, 232, 146);
+}
+h2{
+    margin-top:90px;
+    margin-left:70px;
+    font-family: sans-serif;
+    letter-spacing:6px;
+    font-size:18px;
+    text-transform:uppercase;
+    font-weight:800;
+}
+h1{
+
+    font-size:100px;
+     font-family: "Nunito", sans-serif;
+     font-weight:900;
+     margin-left:70px;
+}
+.info{
+    text-align:center;
+    padding-left:30px;
+
+    width:70%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    font-family: "Inter", sans-serif;
+}
+h3{
+    margin-top:30px;
+    margin-left:200px;
+ font-family: "Inter", sans-serif;
+}
+.second{
+    display:flex;
+    justify-content:end
+}
+i{
+    font-size:50px;
+    margin-right:30px;
+    
+}
+#pikachu{
+    /* left:40% */
+    position:absolute;
+    top:20%;
+    left:45%
+}
